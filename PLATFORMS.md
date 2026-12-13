@@ -138,6 +138,7 @@ This file lists each platform known to Fauxhai and the available versions for ea
 - 20.04
 - 22.04
 - 24.04
+- 26.04
 
 ### windows
 
