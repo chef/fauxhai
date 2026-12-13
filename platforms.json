@@ -305,6 +305,10 @@
     "24.04": {
       "deprecated": false,
       "path": "lib/fauxhai/platforms/ubuntu/24.04.json"
+    },
+    "26.04": {
+      "deprecated": false,
+      "path": "lib/fauxhai/platforms/ubuntu/26.04.json"
     }
   },
   "windows": {
